@@ -296,6 +296,7 @@ End-to-end tests require both servers to be running and Playwright installed. Do
 ## AI Model Notes
 
 - **Configured model:** `ml/saved_models/waste_classifier_10class_retrained_candidate.keras`, MobileNetV2, 224×224 RGB, with ten classes in metadata order: battery, cardboard, glass, metal, organic, paper, plastic, rubber, textile, trash.
+- **Training data:** 10,738 unique usable images across all ten classes: 3,112 battery, 864 cardboard, 918 glass, 1,199 metal, 847 organic, 1,094 paper, 1,401 plastic, 353 rubber, 318 textile, and 632 trash. The manifest split contains 7,516 training, 1,611 validation, and 1,611 held-out test images.
 - **Evaluation:** the matching three-view report records 86.1% accuracy, 98.93% battery recall, and 100% rubber recall on a 1,611-image held-out test split. Validation-only calibration accepts 72.63% of images at 97.01% accuracy; these metrics do not guarantee every photo will be recognized correctly. A documented hard battery example still scores metal at 42.8%, so it is returned as uncertain instead of receiving a metal recommendation.
 - **Uncertainty handling:** the model's calibrated gates are 0.75 confidence and 0.10 top-two margin; lower-confidence cases can return `uncertain`. No matching OOD artifact is present for the configured model, so do not claim OOD filtering is active.
 - See [docs/03_ai_model.md](./docs/03_ai_model.md) for verified local model and dataset status.
