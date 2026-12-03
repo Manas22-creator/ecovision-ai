@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.egg-info/
+dist/
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Local HTTPS development certificates
+frontend/dev-cert.pem
+frontend/dev-key.pem
+
+# Uploads (user data - never commit)
+uploads/
+backend/uploads/
+backend/instance/
+frontend/dev-cert.pem
+frontend/dev-key.pem
+*.pkl
+
+# ML datasets (too large)
+ml/datasets/
+ml/datasets/*
+!ml/datasets/dataset_sources.md
+!ml/datasets/README_DATASET.md
+
+# Commit only the deployable ten-class classifier and its reproducibility reports.
+ml/saved_models/*
+!ml/saved_models/waste_classifier_10class_retrained_candidate.keras
+!ml/saved_models/waste_classifier_10class_retrained_candidate_metadata.json
+!ml/saved_models/waste_classifier_10class_retrained_candidate_eval.json
+!ml/saved_models/waste_classifier_10class_retrained_candidate_calibration.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+
+# Local secrets (generated VAPID keys)
+backend/instance/
+
+# Crash dumps / local test artefacts
+core
+*.log
+.pytest_cache/
+htmlcov/
+.coverage
+coverage/
+test-results/
+playwright-report/
+*.trace

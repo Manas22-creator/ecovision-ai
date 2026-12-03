@@ -1,0 +1,41 @@
+{
+  "categories": [
+    "battery",
+    "cardboard",
+    "glass",
+    "metal",
+    "organic",
+    "paper",
+    "plastic",
+    "rubber",
+    "textile",
+    "trash"
+  ],
+  "num_classes": 10,
+  "dataset_name": "manifest.csv",
+  "dataset_size": 10738,
+  "test_size": 1611,
+  "split_seed": 42,
+  "split_counts": {
+    "train": 7516,
+    "validation": 1611,
+    "test": 1611
+  },
+  "test_accuracy": 0.8541278708876474,
+  "architecture": "MobileNetV2 transfer learning; fine-tuned classifier head",
+  "img_size": 224,
+  "input_scale": "[0,1] float32 RGB",
+  "class_indices": {
+    "battery": 0,
+    "cardboard": 1,
+    "glass": 2,
+    "metal": 3,
+    "organic": 4,
+    "paper": 5,
+    "plastic": 6,
+    "rubber": 7,
+    "textile": 8,
+    "trash": 9
+  },
+  "source_manifest": "ml/datasets/ten_class_preparation/manifest.csv"
+}
